@@ -1,0 +1,10 @@
+{
+  "name": "reel-studio",
+  "version": "0.9.0",
+  "displayName": "EDITH",
+  "description": "EDITH (antes Reel Studio), editor de reels con IA: convierte clips del celular en videos verticales profesionales con subtítulos animados, gráficos, música y la marca del negocio.",
+  "author": {
+    "name": "HM"
+  },
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,13 @@
+{
+  "version": "0.1.2",
+  "assets": {
+    "darwin-arm64": {
+      "sha256": "5e880ec3209e6adde631a8fef1921e0272c250b96c1f625a4b0929619a44721c",
+      "size": 7188354
+    },
+    "linux-x86_64": {
+      "sha256": "7d2f7806afa57917f3cb47ace99de1f5d86cb0f6abd94ceca907a5e1f3aeff6c",
+      "size": 7669329
+    }
+  }
+}
